@@ -1,4 +1,3 @@
-```
 import maya.cmds as cmds
 import json
 import os
@@ -300,4 +299,3 @@ class QuickSelectTool:
         cmds.setParent("..")
 
 QuickSelectTool()
-```
